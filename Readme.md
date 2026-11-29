@@ -54,10 +54,12 @@ My goal is simple: write clean code, build reliable software, and grow into an e
   <img src="https://streak-stats.demolab.com?user=Abishek07-tech&theme=city_lights&hide_border=false&border_radius=5" height="150"/>
 </div>
 
-<h2 align="center">📈 Activity Graph</h2>
+<h2 align="center">🧩 LeetCode Stats</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Abishek07-tech&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16" alt="Activity Graph"/>
+  <a href="https://leetcode.com/u/Abishek1005/">
+    <img src="https://leetcard.jacoblin.cool/Abishek1005?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
+  </a>
 </p>
 
 <h2 align="center">⌘ Commit Activity</h2>
@@ -70,7 +72,7 @@ My goal is simple: write clean code, build reliable software, and grow into an e
   </picture>
 </p>
 
-<<h2 align="center">⌘ Philosophy</h2>
+<h2 align="center">⌘ Philosophy</h2>
 
 <p align="center">
   <i>"If you miss an opportunity, don't fill the eyes with tears.<br>It will hide another better opportunity in front of you"</i>
